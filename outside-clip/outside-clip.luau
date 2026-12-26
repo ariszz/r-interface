@@ -29,8 +29,9 @@ return function(Target)
 			Object.BorderColor3 = White
 		elseif Extra == "Text" then
 			Object.BackgroundTransparency = 1
-			Object.Text = "HHHHH"
-			Object.TextSize = 24
+			-- (one letter that is taller and wider than every object here)
+			Object.Text = "H"
+			Object.TextSize = 60
 			Object.TextColor3 = White
 		elseif Extra == "Child" then
 			local Child = Instance.new("Frame")
