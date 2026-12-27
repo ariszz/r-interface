@@ -9,8 +9,8 @@ Studio 0.751.0.7511605, unmodified, a new empty place, graphics quality level 21
 
 r-interface at the same size and scale (each scene's options are in its first lines):
 
-- `*-before.png`: main at d3cabda with the change to the edges of `UIStroke`s (commit 14ea2a9), which this change builds on
-- `*-this-change.png`: this change (commit 9524bf2)
+- `*-before.png`: main at 9f18d91
+- `*-this-change.png`: this change (commit 97b24cc)
 
 Against `*-studio-edit-1.png`:
 
